@@ -1,0 +1,12 @@
+mean1=38
+wrongnumber=36
+corectnumber=56
+totalnumber=40
+sum=mean1*totalnumber
+print("sum of 40 number is :",sum)
+
+num2=sum-((wrongnumber)-(corectnumber))
+print("num2 is :",num2)
+
+mean2=num2/totalnumber
+print(mean2)
